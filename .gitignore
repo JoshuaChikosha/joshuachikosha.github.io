@@ -9,4 +9,5 @@ __pycache__/
 
 # Editor / local tooling
 .cursor/
+.claude/
 

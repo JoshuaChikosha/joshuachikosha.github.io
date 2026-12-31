@@ -1,384 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About Me - Joshua Chikosha</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>More about me – Joshua Chikosha</title>
+  <meta name="description" content="Photos, music, and clubs. The parts of Joshua Chikosha that don't fit on a résumé.">
+  <meta name="color-scheme" content="light dark">
 
+  <link rel="icon" href="assets/img/icons/mark.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/img/icons/logojc.png">
 
-  <!-- Logo -->
-  <link rel="icon" href="assets/img/icons/logojc.png" /> 
-
-
-  <!-- Google Fonts (Poppins) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  />
-
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-    rel="stylesheet"
-  />
-
-  <link rel="stylesheet" href="assets/css/campaign.css" />
-
-  <style>
-    .navbar {
-      height:56px;
-    }
-    .navbar-light {
-      background-color: #fff !important;
-    }
-    .navbar-light .nav-link {
-      color: #000 !important;
-      font-weight: 600;
-    }
-    .navbar-brand {
-    font-size: 1.2rem;
-    max-width: 175px;
-    overflow: hidden;
-    white-space: nowrap;
-  }
-
-    .collage-img {
-      width: 100%;
-      height: 200px; 
-      object-fit: cover;
-      border-radius: 5px;
-    }
-
-    /*  container for the carousel images */
-.custom-carousel-container {
-  height: 400px;  
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #FFFFFF; /
-}
-
-.custom-carousel-container img {
-  max-height: 100%;
-  max-width: 100%;
-  object-fit: contain; 
-}
-
-/* smaller devices */
-@media (max-width: 576px) {
-  .custom-carousel-container {
-    height: 300px;
-  }
-}
-    
-
-.carousel-inner .ratio img {
-  object-fit: contain;
-}
-
-.carousel-control-prev-icon {
-  background-image: url("data:image/svg+xml;charset=utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M7 1L3 5l4 4' fill='none' stroke='black' stroke-width='1'/></svg>");
-}
-
-.carousel-control-next-icon {
-  background-image: url("data:image/svg+xml;charset=utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M3 1l4 4-4 4' fill='none' stroke='black' stroke-width='1'/></svg>");
-}
-
-
-
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
+  <link rel="stylesheet" href="assets/css/stylesheet.css">
 </head>
+
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!--  TOP NAVBAR -->
-  <nav class="navbar navbar-light fixed-top custom-navbar shadow-sm">
-    <div class="container d-flex justify-content-between">
+  <header class="top">
+    <a class="mark" href="index.html" aria-label="Joshua Chikosha, home">
+      <svg viewBox="0 0 9 5" width="36" height="20" shape-rendering="crispEdges" aria-hidden="true">
+        <path d="M3 0h1v5H0V3h1v1h2zM5 0h4v1H6v3h3v1H5z" />
+      </svg>
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
 
-      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
-        <span style="color:#cc5500;">Joshua</span>&nbsp;Chikosha
-      </a>
+  <main id="main">
 
-      <!-- -->
-      <div>
-        <a href="index.html" class="nav-link d-inline-block">Portfolio</a>
-      </div>
-    </div>
-  </nav>
-
-
-
-
-  <section style="margin-top:56px; background-color:#fdfdfd;" class="py-5 text-center">
-    <div class="container">
-      <h1 class="fw-bold mb-3" style="color: #cc5500;">
-        Meet Joshua Chikosha
-      </h1>
-      <p class="text-muted fs-5 mb-0">
-        ECE Honors Student @ UT Austin &mdash; I'm Always learning, running, and exploring!
+    <section>
+      <figure class="portrait">
+        <img src="assets/img/photos/glasses.jpg" width="480" height="494"
+          alt="Joshua wearing round glasses and an NSBE polo, smiling outdoors">
+        <figcaption>I have glasses but never wear them.</figcaption>
+      </figure>
+      <h1>More about me</h1>
+      <p>
+        I run cross country and track, and I'm in the Texas Running Club. I also ride with the Orange Bike Project,
+        boulder, read, and go thrifting.
       </p>
-    </div>
-  </section>
+      <p>
+        I collect vinyl records, and I like watching and analyzing films.
+      </p>
+    </section>
 
-  <main class="bg-white pb-5">
-    <div class="container">
+    <section aria-labelledby="music">
+      <h2 id="music">Music</h2>
+      <p>
+        My favorites right now are Tyler, The Creator, ABBA, Piero Piccioni, MF DOOM, Sade, John Coltrane, Marvin Gaye,
+        and Cleo Sol. There's more on my <a href="https://open.spotify.com/user/underp231">Spotify</a>, including my
+        <a href="https://open.spotify.com/playlist/37i9dQZF1EpkNFdh2XRHq9">On Repeat playlist</a>.
+      </p>
+    </section>
 
-      <section class="my-5">
-        <div class="row align-items-center">
-        <!-- Left Column: Carousel -->
-        <div class="col-md-5 mb-3 mb-md-0">
-          <div id="aboutMeCarousel" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <div class="custom-carousel-container">
-                  <img 
-                    src="assets/img/aboutme/me.png" 
-                    alt="Joshua's Photo" 
-                    class="d-block w-100">
-                </div>
-              </div>
-              <div class="carousel-item">
-                <div class="custom-carousel-container">
-                  <img 
-                    src="assets/img/aboutme/me2.jpg" 
-                    alt="Joshua's Photo 2" 
-                    class="d-block w-100">
-                </div>
-              </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#aboutMeCarousel" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#aboutMeCarousel" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
-          </div>
-        </div>
+    <section aria-labelledby="clubs">
+      <h2 id="clubs">Clubs</h2>
+      <p>
+        I'm also in the National Society of Black Engineers, the Association of Black Computer Scientists, Students of
+        East Africa, ColorStack, IEEE, and the UT Dell Aspire Program.
+      </p>
+    </section>
 
+    <section aria-labelledby="photos">
+      <h2 id="photos">Photos</h2>
+      <div class="photos">
+        <figure class="wide">
+          <img src="assets/img/photos/run.jpg" width="800" height="600"
+            alt="Downtown Austin at golden hour, seen from a riverside path with people walking along it">
+          <figcaption>Austin, from a run</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/group-ride.jpg" width="800" height="600" loading="lazy"
+            alt="A crowd of cyclists gathered in a parking lot under a clear sky">
+          <figcaption>Group ride</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/park.jpg" width="800" height="600" loading="lazy"
+            alt="Friends standing in a park with bikes on the grass and the Austin skyline behind">
+          <figcaption>At the park with friends</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/yachty.jpg" width="800" height="450" loading="lazy"
+            alt="Dark arena with a small stage lit in blue smoke">
+          <figcaption>Yachty</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/chromakopia.jpg" width="800" height="456" loading="lazy"
+            alt="Concert stage flooded with green light, with the word Chromakopia on a container">
+          <figcaption>Chromakopia</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/cowboy-bebop.jpg" width="800" height="600" loading="lazy"
+            alt="A band on stage in an old theatre, seen over the crowd">
+          <figcaption>Cowboy Bebop live</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/paramount.jpg" width="800" height="600" loading="lazy"
+            alt="The lit Paramount Theatre sign on a street at night">
+          <figcaption>The Paramount, January 2024</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/arcade.jpg" width="800" height="450" loading="lazy"
+            alt="Arcade lit in purple and red with rows of cabinets">
+          <figcaption>Arcade</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/new-york.jpg" width="800" height="450" loading="lazy"
+            alt="Billboards lit up at night in New York">
+          <figcaption>New York</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/wall.jpg" width="800" height="600" loading="lazy"
+            alt="Record sleeves hung in a row on a wall in warm orange light">
+          <figcaption>Records on the wall</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/photos/mural.jpg" width="800" height="600" loading="lazy"
+            alt="A long, colourful mural crowded with cartoon characters">
+          <figcaption>Mural</figcaption>
+        </figure>
+      </div>
+    </section>
 
-          <!-- Right Column: Text -->
-          <div class="col-md-7">
-            <h2 class="text-black fw-bold mb-3">Some more info about me</h2>
-            <p class="fs-5 text-muted">
-              I’m <strong>Joshua Chikosha</strong>. I love running, reading, and watching movies. 
-              Soon, I’ll be heading to <strong>Barcelona</strong> for a study abroad program!
-            </p>
-            <p class="fs-5 text-muted">
-              I’m originally from <strong>Fort Worth</strong>. Fun fact: I have glasses 
-              but never wear them for some reason.
-            </p>
-          </div>
-        </div>
-      </section>
-      
-      
-
-      <!-- Photo Collage -->
-      <section class="my-5">
-        <h2 class="text-black fw-bold mb-3">A Few Visuals</h2>
-        <div class="row g-3">
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/yachty.JPEG" alt="Yachty" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/art.JPEG" alt="Street art" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/vinyl.JPEG" alt="Vinyls" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/obp.JPEG" alt="Austin" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/chromakopia.jpg" alt="chromakopia" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/cowboybebop.JPG" alt="concert" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/nyc.JPEG" alt="nyc" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/obp1.JPG" alt="biking" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/arcade.JPEG" alt="biking" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/run.JPG" alt="biking" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/para.JPEG" alt="biking" class="collage-img" />
-          </div>
-          <div class="col-6 col-md-3">
-            <img src="assets/img/aboutme/wall.JPG" alt="biking" class="collage-img" />
-          </div>
-
-        </div>
-      </section>
-
-      <!-- SECTION: Interests & Hobbies (3-col) -->
-      <section class="my-5">
-        <h2 class="text-black fw-bold mb-3">Interests & Hobbies</h2>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="p-4 border border-orange rounded-3 h-100">
-              <h5 class="text-orange fw-semibold mb-2">Clubs & Orgs</h5>
-              <ul class="fs-6 text-muted mb-0">
-                <li>National Society of Black Engineers (NSBE)
-                  <img 
-                src="assets/img/campaign/nsbe-logo.png" 
-                alt="Crying emoji" 
-                style="width: 20px; height: 20px; margin-left: -1px;"
-              />
-                </li>
-                <li>Students of East Africa (SEA)
-                  <img 
-                src="assets/img/aboutme/sea-removebg-preview.png" 
-                alt="Crying emoji" 
-                style="width: 20px; height: 20px; margin-left: -1px;"
-              />
-                </li>
-                <li>Texas Running Club (TRC)
-                  <img 
-                src="assets/img/companyIcons/UT.png" 
-                alt="Crying emoji" 
-                style="width: 20px; height: 20px; margin-left: -1px;"
-              />
-                </li>
-                <li>Association of Black Computer Scientists (ABCS)
-                  <img 
-                  src="assets/img/aboutme/abcs.png" 
-                  alt="Crying emoji" 
-                  style="width: 20px; height: 20px; margin-left: -1px;"
-                />
-                </li>
-                <li>Orange Bike Project (OBP)
-                  <img 
-                  src="assets/img/companyIcons/UT.png" 
-                  alt="Crying emoji" 
-                  style="width: 20px; height: 20px; margin-left: -1px;"
-                />
-                </li>
-                <li>ColorStack</li>
-                <li>IEEE</li>
-                <li>UT Dell Aspire Program</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="p-4 border border-orange rounded-3 h-100">
-              <h5 class="text-orange fw-semibold mb-2">Hobbies</h5>
-              <ul class="fs-6 text-muted mb-0">
-                <li>Reading (textbooks half the time)</li>
-                <li>Watching & Reviewing movies</li>
-                <li>Collecting vinyl records</li>
-                <li>Thrift Stores</li>
-                <li>Running, cross country &amp; track</li>
-                <li>Bouldering</li>
-                <li>Biking</li>
-                <li>Film analysis</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Music & More -->
-          <div class="col-md-4">
-            <div class="p-4 border border-orange rounded-3 h-100">
-              <h5 class="text-orange fw-semibold mb-2">Music &amp; More</h5>
-              <p class="fs-6 text-muted">
-                Current Favorites: Tyler, The Creator, ABBA, Piero Piccioni,
-                MF DOOM, Sade, John Coltrane, Marvin Gaye, Cleo Sol.
-              </p>
-              <p class="fs-6 text-muted mb-0">
-                Check 
-                <a href="https://open.spotify.com/user/underp231?si=a40529477a1b4758"
-                   target="_blank" 
-                   style="color:#cc5500; font-weight:600;">
-                  my Spotify
-                </a>
-                for more of what I listen to and 
-                <a href="https://letterboxd.com/filmlover789/"
-                   target="_blank" 
-                   style="color:#cc5500; font-weight:600;">
-                  my Letterboxd
-                </a>
-                for questionable movie takes! I also have some songs i listen to down below.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="my-5">
-        <h2 class="text-black fw-bold mb-3">A Little Extra</h2>
-        <p class="text-muted fs-5">
-          Some songs I’ve been listening to lately.
-        </p>
-        <div class="row justify-content-center mt-4">
-          <div class="col-lg-8">
-            <div class="p-4 border border-orange rounded-3 d-flex flex-column">
-              <h5 class="text-orange fw-semibold mb-2">What I&apos;ve been listening to</h5>
-              <p class="text-muted fs-6">
-                This is just my On Repeat playlist on Spotify
-                <img 
-                src="assets/img/aboutme/proud.png" 
-                alt="Crying emoji" 
-                style="width: 20px; height: 20px; margin-left: -1px;"
-              />
-              </p>
-              <div class="mt-2">
-                <iframe
-                  style="border-radius:12px"
-                  src="https://open.spotify.com/embed/playlist/37i9dQZF1EpkNFdh2XRHq9?utm_source=generator"
-                  width="100%"
-                  height="650"
-                  frameborder="0"
-                  allowfullscreen=""
-                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                  loading="lazy">
-                </iframe>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-  
-
-      <!-- CONTACT CTA -->
-      <section class="text-center mt-5">
-        <h2 class="text-black fw-bold mb-3">Connect with Me</h2>
-        <p class="text-muted fs-5">
-          Reach out if there's anything you want to chat about!
-        </p>
-        <a href="mailto:joshuachikosha@gmail.com" class="btn btn-orange btn-lg px-4 py-2">
-          Contact Me
-        </a>
-      </section>
-    </div>
   </main>
 
-  <footer class="bg-black text-white py-3 mt-auto">
-    <div class="container text-center">
-      <p class="mb-0 fw-semibold">
-        © 2025 Joshua Chikosha
-      </p>
-      <small>I'm Always learning, running, and exploring!</small>
-      <p style="font-size: 0.6rem;">
-        Images belong to their respective owners; no copyright infringement intended. 
-        Used under fair use for non-commercial display only.
-      </p>
-    </div>
+  <footer>
+    <p><a href="index.html">Back to the main page</a></p>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

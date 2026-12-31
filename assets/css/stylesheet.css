@@ -1,99 +1,336 @@
+/* Shared by index.html and aboutme.html.
+   campaign.html and myRecruitingCycle.html use campaign.css instead. */
+
 :root {
-  --bs-primary: #CC5500 !important; /* Trying to get Burnt Orange but i think bootstrap keeps overriding it with Blue*/
-  --bs-primary-rgb: 204,85,0;
+  color-scheme: light dark;
+
+  --paper: #ebeae6;
+  --ink: #1a1a1a;
+  --soft: #595959;
+  --line: #a9a9a9;
+  --accent: #2a52be;
+
+  --column: 680px;
+  --logo: 22px;
+  --logo-gap: 14px;
 }
 
-/* Force .btn-primary to have an orange background, orange border, white text */
-.btn-primary {
-  background-color: #CC5500 !important;
-  border-color: #CC5500 !important;
-  color: #fff !important;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1d1d1d;
+    --ink: #e8e8e8;
+    --soft: #a6a6a6;
+    --line: #5a5a5a;
+    --accent: #9db8ff;
+  }
 }
 
-.btn-primary:hover,
-.btn-primary:focus {
-  background-color: #b44a00 !important; /* slightly darker orange on hover/focus */
-  border-color: #b44a00 !important;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-/* For outline style: .btn-outline-primary */
-.btn-outline-primary {
-  color: #CC5500 !important;
-  border-color: #CC5500 !important;
-  background-color: transparent !important;
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
-.btn-outline-primary:hover,
-.btn-outline-primary:focus {
-  color: #fff !important;
-  background-color: #CC5500 !important;
-  border-color: #CC5500 !important;
-}
-
-/*  Poppins from Google Fonts */
 body {
-  font-family: 'Poppins', sans-serif;
-  background-color: #fefefe;
+  max-width: calc(var(--column) + 48px);
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.6 B612, Verdana, "DejaVu Sans", sans-serif;
 }
 
-/* Navbar brand with a little bigger font */
-.navbar-brand {
-  font-size: 1.4rem;
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
 }
 
-/* big photo section styles */
-#hero {
-  background-color: #f9f9f9;
-}
-#hero img {
-  max-height: 400px;
-  object-fit: cover;
+p {
+  text-wrap: pretty;
 }
 
-/* Subtle transition on hover for links, buttons, etc. */
-a,
-.btn {
-  transition: all 0.3s ease;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
+
+/* Links */
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
 a:hover {
-  color: #CC5500 !important;
-  opacity: 0.85;
-}
-.btn:hover {
-  opacity: 0.85;
+  color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
-/* Section headings */
-.section-heading h2,
-.text-center h2,
-.text-center h6 {
-  letter-spacing: 0.5px;
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
-/* Skill cards, etc. */
-.skill-card {
-  padding: 1.5rem;
-  margin: 0.5rem;
-  border: 1px solid transparent;
-  border-radius: 0.375rem;
-  transition: transform 0.3s ease;
-}
-.skill-card:hover {
-  transform: translateY(-2px);
-}
-.project-card {
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  border: 1px solid #e0e0e0;
-  border-radius: 0.5rem;
-  transition: transform 0.3s ease;
-}
-.project-card:hover {
-  transform: translateY(-2px);
+.skip {
+  position: absolute;
+  left: -9999px;
 }
 
-/* Footer */
-footer .social-links a:hover {
-  color: #ffbf00; 
+.skip:focus {
+  left: 16px;
+  top: 12px;
 }
 
+/* Header */
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.mark svg {
+  display: block;
+  fill: var(--ink);
+}
+
+.mark:hover svg {
+  fill: var(--accent);
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+
+nav a {
+  padding: 6px 0;
+  color: var(--soft);
+  text-decoration-color: transparent;
+}
+
+/* Sections */
+
+section {
+  display: flow-root; /* contain the floated portraits */
+  margin-top: 64px;
+}
+
+section p + p,
+section figure + p,
+section p + figure {
+  margin-top: 16px;
+}
+
+h1 {
+  margin-bottom: 14px;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  line-height: 1.3;
+  scroll-margin-top: 32px;
+}
+
+h3 {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.polaroid {
+  float: right;
+  width: 168px;
+  margin: 4px 0 16px 36px;
+}
+
+@media (min-width: 561px) {
+  .intro p {
+    margin-right: 204px; /* polaroid + its margin, so text never wraps under it */
+  }
+}
+
+/* Experience, campus and project lists.
+   On wide screens the logos hang outside the column, so every line of text
+   keeps the same left edge. */
+
+.entries {
+  display: grid;
+  gap: 28px;
+  margin-top: 20px;
+  list-style: none;
+}
+
+.entries li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 24px;
+}
+
+.logo {
+  position: absolute;
+  top: 2px;
+  left: calc(-1 * (var(--logo) + var(--logo-gap)));
+  width: var(--logo);
+  height: var(--logo);
+  object-fit: contain;
+}
+
+.note {
+  color: var(--soft);
+  font-weight: 400;
+}
+
+.when {
+  color: var(--soft);
+  font-size: 14px;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.what {
+  grid-column: 1 / -1;
+  margin-top: 2px;
+  color: var(--soft);
+  font-size: 15px;
+}
+
+.what b {
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.more {
+  margin-top: 28px;
+}
+
+/* Photos */
+
+figcaption {
+  margin-top: 8px;
+  color: var(--soft);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 20px;
+}
+
+.photos .wide {
+  grid-column: 1 / -1;
+}
+
+.portrait {
+  float: right;
+  width: 200px;
+  margin: 4px 0 16px 36px;
+}
+
+/* Contact */
+
+.contact {
+  margin-top: 16px;
+}
+
+.contact div {
+  display: flex;
+}
+
+.contact dt {
+  flex: 0 0 104px;
+  color: var(--soft);
+}
+
+.contact dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  margin-top: 96px;
+  color: var(--soft);
+  font-size: 13px;
+}
+
+/* No room for logos in the margin: bring them back into the column. */
+
+@media (max-width: 800px) {
+  .entries li:has(.logo) {
+    padding-left: calc(var(--logo) + var(--logo-gap));
+  }
+
+  .logo {
+    left: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 28px 20px 48px;
+  }
+
+  nav {
+    gap: 16px;
+  }
+
+  section {
+    margin-top: 52px;
+  }
+
+  .polaroid {
+    width: 112px;
+    margin-left: 20px;
+  }
+
+  .portrait {
+    width: 128px;
+    margin-left: 20px;
+  }
+
+  .entries li {
+    grid-template-columns: 1fr;
+  }
+
+  .photos {
+    gap: 24px 12px;
+  }
+
+  .contact dt {
+    flex-basis: 88px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .logo.ink {
+    filter: invert(1);
+  }
+
+  img:not(.logo) {
+    filter: brightness(0.92);
+  }
+}
